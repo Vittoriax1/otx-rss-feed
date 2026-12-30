@@ -1,5 +1,24 @@
-config.json
+# Secrets
 .env
-*.key
-*.pem
+config.json
 secrets.json
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Keys and certificates
+*.pem
+*.key
+*.crt
+
+# Logs
+*.log
