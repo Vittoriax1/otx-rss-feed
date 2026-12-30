@@ -1,0 +1,5 @@
+config.json
+.env
+*.key
+*.pem
+secrets.json
